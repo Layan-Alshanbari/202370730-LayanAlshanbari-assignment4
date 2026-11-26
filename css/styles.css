@@ -18,7 +18,12 @@ body {
 /* Navigation */
 
 header {
-    background-color: #E2E8F0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #0B1220;
+    border-bottom: 1px solid #243247;
+    outline: 5px solid red;
 }
 
 nav {
@@ -27,23 +32,57 @@ nav {
     align-items: center;
     justify-content: space-between;
     gap: 1rem;
-    max-width: 1000px;
+    max-width: 1100px;
+    min-height: 72px;
     margin: auto;
-    padding: 1rem;
+    padding: 0.85rem 1.25rem;
+}
+
+nav > a {
+    color: #F8FAFC;
+    font-size: 1.15rem;
+    font-weight: bold;
+    text-decoration: none;
 }
 
 nav ul {
     display: flex;
+    flex-wrap: wrap;
+    align-items: center;
     gap: 1rem;
     margin: 0;
     padding: 0;
     list-style: none;
 }
 
-nav a {
-    color: #1D4ED8;
-    font-weight: bold;
+nav ul a {
+    color: #CBD5E1;
+    font-weight: 500;
     text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+nav ul a:hover {
+    color: #FFFFFF;
+}
+
+nav button {
+    padding: 0.55rem 0.9rem;
+    color: #F8FAFC;
+    background-color: transparent;
+    border: 1px solid #64748B;
+    border-radius: 999px;
+    cursor: pointer;
+}
+
+nav button:hover {
+    background-color: #1D4ED8;
+}
+
+nav a:focus-visible,
+nav button:focus-visible {
+    outline: 3px solid #60A5FA;
+    outline-offset: 3px;
 }
 
 /* Main sections */
@@ -52,6 +91,7 @@ section {
     max-width: 1000px;
     margin: auto;
     padding: 3rem 1rem;
+    scroll-margin-top: 5rem;
 }
 
 #home {
@@ -150,13 +190,26 @@ footer {
 /* JavaScript adds .dark-mode to body; these rules override the light colors. */
 body.dark-mode {
     color: #F8FAFC;
-    background-color: #000000;
+    background-color: #0B1220;
 }
 
-body.dark-mode header,
 body.dark-mode footer,
 body.dark-mode #home {
     background-color: #0014C4;
+}
+
+body.dark-mode header {
+    background-color: #0B1220;
+}
+
+body.dark-mode nav button {
+    color: #F8FAFC;
+    background-color: transparent;
+    border: 1px solid #64748B;
+}
+
+body.dark-mode nav button:hover {
+    background-color: #1D4ED8;
 }
 
 body.dark-mode .about-text,
