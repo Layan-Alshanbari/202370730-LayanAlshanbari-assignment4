@@ -1,8 +1,8 @@
-# AI Usage Report — Assignment 3
+# AI Usage Report — Assignment 4
 
 ## Tools Used & Use Cases
 
-ChatGPT was the only AI tool I used for Assignment 3. I used ChatGPT (GPT-6 Luna) as a tutor and coding assistant to understand the requirements, add and debug the GitHub API feature, sort repositories, save the theme preference, and improve the documentation. I adapted the suggestions and tested the features in my Assignment 3 repository, which builds on my Assignment 2 project. AI assistance for code carried forward from Assignment 2 is identified in the usage log.
+ChatGPT was the only AI tool I used for Assignment 4. I used it as a tutor to discuss design choices, understand and troubleshoot HTML and CSS changes,code segments, and improve my documentation. I reviewed the suggestions and tested the changes I kept. The website also carries forward AI-assisted features from earlier assignments; their original AI use is documented in those assignment reports.
 
 ## Usage Log
 
@@ -82,7 +82,7 @@ ChatGPT explained the code suggestions so I could understand them. I tested the 
 
 ## Benefits
 
-Using ChatGPT as a tutor helped me break the work into smaller steps. Its explanations helped me understand how the GitHub API response is fetched and displayed, how the repository sort menu works, and how `localStorage` remembers the theme. I tested the changes in the browser as I added them.
+Using ChatGPT as a tutor helped me break the work into smaller steps. Its explanations helped me understand how the GitHub API response is fetched and displayed, how the repository sort menu works, and how `localStorage` remembers the theme, it helped me in brainstorming ideas to improve my website and enhance the styling and layout. I tested the changes in the browser as I added them.
 
 ## Challenges
 
@@ -94,5 +94,5 @@ I declare that this report and the attached evidence document all of my AI use i
 
 Name: Layan Alshanbari  
 Student ID: 202370730  
-Date: 2026-10-21  
+Date: 2026-11-27 
 Signature: Layan Alshanbari
