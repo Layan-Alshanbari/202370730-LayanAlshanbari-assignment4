@@ -31,6 +31,7 @@
 
 <main>
     <section id="home">
+        <div class="hero-content">
         <p id="greeting">Welcome!</p>
 
         <h1>Hello, I am Layan Alshanbari</h1>
@@ -38,16 +39,38 @@
         <p>Computer Science Student Exploring Web Development</p>
 
         <a href="#projects">View My Projects</a>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+            <span>LA</span>
+        </div>
     </section>
 
     <section id="about">
         <h2>About Me</h2>
 
-        <p class="about-text">
-            I am a computer science student at KFUPM. This semester, I am taking
-            SWE 363, which has sparked my interest in web development. By the end
-            of the semester, I hope to develop a professional website.
-        </p>
+        <div class="about-layout">
+            <div class="about-images">
+                <img
+                        class="about-photo"
+                        src="assets/images/Personal-Picture.webp"
+                        alt="Portrait of Layan Alshanbari"
+                >
+
+                <img
+                        class="university-logo"
+                        src="assets/images/KFUPM.webp"
+                        alt="KFUPM logo"
+                >
+            </div>
+
+            <div class="about-text">
+                <p>Hi, I’m Layan, a Computer Science student at KFUPM exploring web development. I like the mix of creativity and problem-solving: HTML gives a page structure, CSS gives it personality, and JavaScript helps it do something useful—or explains why the button isn’t working.
+                    My projects range from a KFUPM events app concept to a smart traffic-light program, and each has taught me to break big problems into smaller steps and keep testing until things behave.
+                    I’m still learning, but I enjoy turning ideas into clear, useful web experiences. Next, I hope to strengthen my front-end skills and create projects people can actually use—without needing a traffic light to guide them through the page.
+                </p>
+
+            </div>
+        </div>
     </section>
 
     <section id="projects">
@@ -139,4 +162,5 @@
     <p>&copy; 2026 Layan Alshanbari. All rights reserved.</p>
 </footer>
 </body>
+
 </html>

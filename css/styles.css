@@ -15,6 +15,72 @@ body {
     line-height: 1.6;
 }
 
+#home {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 2rem;
+    min-height: 70vh;
+    text-align: left;
+}
+.hero-visual {
+    display: grid;
+    place-items: center;
+    min-height: 280px;
+    color: #F8FAFC;
+    background: linear-gradient(135deg, #0B1220, #1D4ED8);
+    border-radius: 24px;
+}
+
+.hero-visual span {
+    font-size: clamp(4rem, 10vw, 7rem);
+    font-weight: bold;
+    letter-spacing: 0.08em;
+}
+@media (max-width: 767px) {
+    #home {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero-visual {
+        min-height: 200px;
+    }
+}
+
+.about-layout {
+    display: grid;
+    grid-template-columns: minmax(200px, 0.7fr) minmax(0, 1.3fr);
+    align-items: center;
+    gap: 2rem;
+}
+
+.about-images {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.about-photo {
+    width: 100%;
+    max-width: 280px;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+.university-logo {
+    width: 150px;
+    max-width: 70%;
+    height: auto;
+    object-fit: contain;
+}
+@media (max-width: 767px) {
+    .about-layout {
+        grid-template-columns: 1fr;
+    }
+}
 /* Navigation */
 
 header {
@@ -134,8 +200,18 @@ button:hover,
     background-color: #FFFFFF;
     border: 2px solid #CBD5E1;
     border-radius: 8px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
-
+.project-card:hover,
+.project-card:focus-within {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(15, 23, 42, 0.14);
+}
+@media (prefers-reduced-motion: reduce) {
+    .project-card {
+        transition: none;
+    }
+}
 .project-card img {
     width: 100%;
     border-radius: 6px;
@@ -144,11 +220,34 @@ button:hover,
 /* Contact form */
 
 #contact-form {
-    max-width: 600px;
-    padding: 1rem;
+    max-width: 620px;
+    padding: 1.5rem;
     background-color: #FFFFFF;
-    border: 2px solid #CBD5E1;
-    border-radius: 8px;
+    border: 1px solid #CBD5E1;
+    border-radius: 16px;
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 0.7rem;
+    border: 1px solid #CBD5E1;
+    border-radius: 5px;
+    font: inherit;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #1D4ED8;
+    box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.18);
+}
+
+#contact-form button {
+    border-radius: 999px;
+    font-weight: bold;
 }
 
 #contact-form div {
@@ -159,14 +258,6 @@ label {
     display: block;
     margin-bottom: 0.3rem;
     font-weight: bold;
-}
-
-input,
-textarea {
-    width: 100%;
-    padding: 0.7rem;
-    border: 1px solid #CBD5E1;
-    border-radius: 5px;
 }
 
 /* Footer */
@@ -194,7 +285,7 @@ body.dark-mode {
 
 body.dark-mode footer,
 body.dark-mode #home {
-    background-color: #0014C4;
+    background-color: #000285;
 }
 
 body.dark-mode header {
@@ -233,11 +324,10 @@ body.dark-mode #home a:hover {
     background-color: #1E40AF;
 }
 
-body.dark-mode input,
-body.dark-mode textarea {
-    color: #FFFFFF;
-    background-color: #111827;
-    border-color: #0014C4;
+body.dark-mode input:focus,
+body.dark-mode textarea:focus {
+    border-color: #60A5FA;
+    box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.3);
 }
 /* Keep API repository cards stacked, even when the shared grid becomes two columns. */
 #github-repositories {
