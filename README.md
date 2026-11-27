@@ -26,7 +26,7 @@ This responsive personal portfolio presents my background and projects using HTM
 
 ## View Online
 
-https://layan-alshanbari.github.io/202370730-LayanAlshanbari-assignment4/
+[Assignment 4 live website](https://layan-alshanbari.github.io/202370730-LayanAlshanbari-assignment4/)
 
 ## How to Run Locally
 
