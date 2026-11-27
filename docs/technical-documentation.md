@@ -1,9 +1,8 @@
-# Technical Documentation
+# Technical Documentation — Assignment 4
 
 ## Project Overview
 
-This project is a responsive personal portfolio website created using HTML, CSS, and JavaScript. It contains About Me, Projects, and Contact sections, along with a home section, SWE and COE project filters, GitHub repositories fetched from the GitHub API and sorted by creation date, a validated demo contact form, and a light/dark theme that remembers the visitor’s choice after refresh.
-
+This responsive personal portfolio web application is built with HTML, CSS, and JavaScript. It presents my background and projects, including an About section with my portrait and KFUPM logo. Visitors can filter project cards, load and sort my public GitHub repositories, switch between light and dark themes, and use a validated demo contact form. The design includes sticky navigation, a responsive hero and About layout, and interactive project cards.
 ## Project Structure
 
 ```text
@@ -25,16 +24,16 @@ repository-root/
 - `index.html` contains the website content.
 - `css/styles.css` contains the design and responsive layout.
 - `js/script.js` handles GitHub repository loading and sorting, project filters, theme persistence, and contact-form validation.
-- `assets/images/` contains the project illustrations.
+- `assets/images/` contains the project illustrations, personal picture, and KFUPM logo.
 - `docs/` contains the assignment documentation.
 
 ## Technical Implementation
 
 The HTML uses semantic elements such as `header`, `nav`, `main`, `section`, `article`, `form`, and `footer`.
 
-CSS Flexbox is used for the navigation, while CSS Grid is used for the project cards. On mobile screens, projects appear in one column. At a width of 768 pixels or more, they appear in two columns.
-JavaScript controls the dark/light theme. When the theme button is clicked, the script adds or removes the `dark-mode` class from the page.
+CSS Flexbox lays out the navigation, and the sticky header stays at the top while visitors scroll. CSS Grid creates the hero and About layouts and organizes the project cards. On narrow screens, the About layout stacks and the project cards appear in one column; at widths of 768 pixels or more, the project cards appear in two columns. Project cards lift slightly on hover, and form fields show a focus style when selected.
 
+JavaScript in `js/script.js` handles the project category filters, fetches public repositories from the GitHub API, and lets visitors sort them by creation date. It saves the selected theme in `localStorage` and handles the contact form’s validation and confirmation. The form is a demo and does not send messages.
 ### GitHub repository API
 
 The script requests up to five public repositories from the GitHub API. It checks whether the request succeeded, converts the response to JSON, and creates a card for each repository with its name, description, main language, and GitHub link. If the request fails, the page displays a user-friendly error message.
@@ -59,12 +58,11 @@ The form checks that the name, email, and message are not empty, then checks the
 
 The website includes:
 
-- Labels connected to the contact-form fields.
-- Required name, email, and message fields.
-- Descriptive alternative text for project images.
-- Semantic HTML elements.
-- An accessible navigation label.
-- Readable text and background colors.
+- Semantic page elements and a labeled main navigation.
+- Labels and required-field validation for the contact form.
+- Alternative text for the project images, my portrait, and the KFUPM logo.
+- Visible focus styles for navigation links, buttons, and form fields.
+- Polite live announcements for repository loading and contact-form feedback.
 
 ## Testing
 
@@ -72,20 +70,33 @@ The website was tested in Safari at mobile-sized and laptop-sized widths. The Gi
 ## Performance Testing
 
 - Tool: Google PageSpeed Insights
-- Test date: 2026/ 11/ 21
-- Device: Mobile and Desktop
-- URL: https://layan-alshanbari.github.io/202370730-layanalshanbari-assignment3/
+- Test date: 2026-11-27
+- URL: [Assignment 4 live website](https://layan-alshanbari.github.io/202370730-LayanAlshanbari-assignment4/)
+
+### Desktop
+
 - Performance: 100
 - Accessibility: 100
 - Best Practices: 100
 - SEO: 100
 - First Contentful Paint: 0.2 s
-- Largest Contentful Paint: 0.2 s
+- Largest Contentful Paint: 0.3 s
 - Total Blocking Time: 0 ms
-- Cumulative Layout Shift: 0.002
-- Speed Index: 0.2 s
-- Findings: PageSpeed listed LCP, caching, and render-blocking suggestions as unscored. No code changes were made based on these suggestions because the site already received a 100 performance score.
+- Cumulative Layout Shift: 0.001
+- Speed Index: 0.3 s
 
+### Mobile
+
+- Performance: 100
+- Accessibility: 100
+- Best Practices: 100
+- SEO: 100
+- First Contentful Paint: 0.8 s
+- Largest Contentful Paint: unavailable (`NO_LCP` error)
+- Total Blocking Time: unavailable (`NO_LCP` error)
+- Cumulative Layout Shift: 0
+- Speed Index: 2.2 s
+- Note: Rerun this test because Lighthouse did not provide LCP or TBT values.
 ## Known Limitations
 
-The contact form is a front-end demo and does not send or store messages. The GitHub repository section requires an internet connection and displays up to five public repositories.
+The contact form validates the fields and displays a confirmation message, but it does not send or store messages. The GitHub repository section requires an internet connection, displays up to five public repositories, and shows an error message if the API request fails.
