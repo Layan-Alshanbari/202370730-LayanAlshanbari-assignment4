@@ -1,19 +1,18 @@
-# Personal Portfolio – Assignment 3
+# Personal Portfolio — Assignment 4
 
 ## Project Description
 
-This project builds on my Assignment 2 portfolio using HTML, CSS, and JavaScript. It displays my public GitHub repositories, which visitors can sort by creation date. It also includes categorized project filters, a validated demo contact form, and a light/dark theme that remembers the visitor’s choice.
+This responsive personal portfolio presents my background and projects using HTML, CSS, and JavaScript. It builds on my earlier portfolio with a refreshed layout, my photo and KFUPM branding, project filters, repositories loaded from the GitHub API, and a theme visitors can switch.
 
 ## Features
 
-- About Me and Projects sections
+- About section with my photo and the KFUPM logo
 - SWE and COE project filters
-- GitHub repositories loaded from the GitHub API
-- Sort repositories by newest or oldest
+- Public GitHub repositories loaded from the GitHub API
+- Repository sorting by newest or oldest
+- Light and dark themes that remember the visitor’s choice
 - Contact form validation and confirmation; the demo does not send messages
-- Responsive design and hover effects
-- Light and dark themes with the visitor’s choice saved
-
+- Responsive layout, sticky navigation, and project-card hover effects
 
 ## Technologies Used
 
@@ -27,7 +26,7 @@ This project builds on my Assignment 2 portfolio using HTML, CSS, and JavaScript
 
 ## View Online
 
-[Open the live portfolio](https://layan-alshanbari.github.io/202370730-layanalshanbari-assignment3/)
+https://layan-alshanbari.github.io/202370730-LayanAlshanbari-assignment4/
 
 ## How to Run Locally
 
@@ -39,10 +38,7 @@ This project builds on my Assignment 2 portfolio using HTML, CSS, and JavaScript
 
 ## AI Usage Summary
 
-I used ChatGPT as a tutor to understand the assignment, add and debug the GitHub API feature, sort repositories, save the theme preference, and document my work. I reviewed and tested the suggestions before using them.
-
-See the [AI Usage Report](docs/ai-usage-report.md) for the detailed usage log, benefits and challenges, learning outcomes, and declaration. I will submit the required AI Evidence ZIP separately through Blackboard; it is not included in this repository.
-
+I used ChatGPT as a tutor for explanations, design suggestions, and CSS troubleshooting while improving my portfolio. I reviewed and tested the changes myself. See [AI Usage Report](docs/ai-usage-report.md) for the detailed usage log and declaration. The required AI Evidence ZIP is submitted separately through Blackboard and is not included in this repository.
 ## Author
 
 Layan Alshanbari
