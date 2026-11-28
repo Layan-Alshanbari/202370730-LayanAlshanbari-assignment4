@@ -87,16 +87,19 @@ The website was tested in Safari at mobile-sized and laptop-sized widths. The Gi
 
 ### Mobile
 
-- Performance: 100
+- Performance: 99
 - Accessibility: 100
 - Best Practices: 100
 - SEO: 100
+- Agentic Browsing: 2/2
 - First Contentful Paint: 0.8 s
-- Largest Contentful Paint: unavailable (`NO_LCP` error)
-- Total Blocking Time: unavailable (`NO_LCP` error)
+- Largest Contentful Paint: 0.8 s
+- Total Blocking Time: 0 ms
 - Cumulative Layout Shift: 0
-- Speed Index: 2.2 s
-- Note: Rerun this test because Lighthouse did not provide LCP or TBT values.
+- Speed Index: 3.6 s
+- Test device: Emulated Moto G Power
+- Test date: 2026-11-28
+- Findings: Lighthouse suggested reducing render-blocking requests, improving image delivery, and using longer cache lifetimes. It also reported that images do not have explicit width and height attributes.
 ## Known Limitations
 
 The contact form validates the fields and displays a confirmation message, but it does not send or store messages. The GitHub repository section requires an internet connection, displays up to five public repositories, and shows an error message if the API request fails.
